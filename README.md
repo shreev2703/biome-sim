@@ -127,9 +127,3 @@ Up to 32k animals in GPU buffers.
 2. Continuous vegetation biomass with water-vegetation feedback (Rietkerk et al. 2004).
 3. Larger brains and a Python bridge for offline training and analysis.
 4. Validation against ecological datasets and patterns.
-
-## Origin
-
-Grew out of `webgpu-biome-sim`, a CIS 5650 (UPenn, Fall 2026) group project by
-Anna Dai, Lilian Xiao and Ximing Luo. This repository is a ground-up rewrite with a new
-architecture.
